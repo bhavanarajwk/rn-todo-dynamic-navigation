@@ -9,7 +9,7 @@ export const todoApi = createApi({
 
   endpoints: (builder) => ({
     getTodos: builder.query({
-      query: () => 'todos?_limit=10',
+      query: () => 'todos?_limit=20',
       providesTags: ['Todos'],
     }),
 
